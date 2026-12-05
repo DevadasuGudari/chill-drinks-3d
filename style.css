@@ -6,6 +6,10 @@
     --line: rgba(255, 255, 255, .2);
     --sans: Inter, "Helvetica Neue", Arial, sans-serif;
     --head: Oswald, "Arial Narrow", Impact, sans-serif;
+    --btn: #fff;
+    --btntxt: #111;
+    --ghost: rgba(255, 255, 255, .1);
+    --shade: linear-gradient(160deg, transparent 30%, rgba(0, 0, 0, .5));
     box-sizing: border-box;
     padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px)
@@ -33,7 +37,7 @@ body::before {
     content: "";
     position: fixed;
     inset: 0;
-    background: radial-gradient(circle at 70% 45%, rgba(255, 255, 255, .22), transparent 55%), linear-gradient(160deg, transparent 30%, rgba(0, 0, 0, .5));
+    background: radial-gradient(circle at 70% 45%, rgba(255, 255, 255, .22), transparent 55%), var(--shade);
     pointer-events: none;
     z-index: 0
 }
@@ -47,7 +51,7 @@ body::before {
     text-align: center;
     font: 700 clamp(90px, 22vw, 340px)/1 var(--head);
     text-transform: uppercase;
-    color: rgba(255, 255, 255, .1);
+    color: var(--ghost);
     z-index: 0;
     white-space: nowrap;
     pointer-events: none
@@ -78,7 +82,7 @@ header {
     font: 700 22px var(--head);
     letter-spacing: 3px;
     text-transform: uppercase;
-    color: #fff;
+    color: var(--ink);
     text-decoration: none
 }
 
@@ -100,8 +104,8 @@ nav a {
 }
 
 nav a.on {
-    color: #fff;
-    background: rgba(255, 255, 255, .16)
+    color: var(--ink);
+    background: var(--card)
 }
 
 nav a.cart {
@@ -176,9 +180,9 @@ h2 {
     text-transform: uppercase;
     text-decoration: none;
     display: inline-block;
-    background: #fff;
-    color: #111;
-    border: 1px solid #fff;
+    background: var(--btn);
+    color: var(--btntxt);
+    border: 1px solid var(--btn);
     border-radius: 40px;
     padding: 14px 28px;
     cursor: pointer
@@ -186,8 +190,8 @@ h2 {
 
 .b.o {
     background: transparent;
-    color: #fff;
-    border-color: rgba(255, 255, 255, .6)
+    color: var(--ink);
+    border-color: var(--ink)
 }
 
 .b:hover {
@@ -206,10 +210,13 @@ h2 {
     border: 1px solid var(--line);
     border-radius: 60px;
     padding: 8px 12px;
-    backdrop-filter: blur(12px)
+    backdrop-filter: blur(12px);
+    max-width: 92vw;
+    overflow-x: auto
 }
 
 .thumbs button {
+    flex-shrink: 0;
     width: 52px;
     height: 60px;
     border-radius: 30px;
@@ -222,7 +229,7 @@ h2 {
 }
 
 .thumbs button.on {
-    border-color: #fff;
+    border-color: var(--ink);
     opacity: 1;
     transform: translateY(-4px)
 }
@@ -323,7 +330,7 @@ h2 {
     border-radius: 50%;
     border: 1px solid var(--line);
     background: transparent;
-    color: #fff;
+    color: var(--ink);
     font-size: 16px;
     cursor: pointer
 }
@@ -366,4 +373,125 @@ footer {
         width: 46px;
         height: 54px
     }
+}
+
+:root[data-theme="light"] {
+    --ink: #111;
+    --soft: rgba(0, 0, 0, .72);
+    --card: rgba(255, 255, 255, .6);
+    --line: rgba(0, 0, 0, .22);
+    --btn: #111;
+    --btntxt: #fff;
+    --ghost: rgba(0, 0, 0, .08);
+    --shade: linear-gradient(rgba(255, 255, 255, .62), rgba(255, 255, 255, .62))
+}
+
+nav {
+    flex-wrap: wrap;
+    justify-content: flex-end
+}
+
+.ic {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 14px
+}
+
+#load {
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    background: #111;
+    color: #fff;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 16px;
+    transition: opacity .5s;
+    font: 600 14px var(--sans);
+    letter-spacing: 3px;
+    text-transform: uppercase
+}
+
+.sp {
+    width: 46px;
+    height: 46px;
+    border: 4px solid rgba(255, 255, 255, .25);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: sp 1s linear infinite
+}
+
+@keyframes sp {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+.srch {
+    width: 100%;
+    max-width: 420px;
+    margin-top: 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    border-radius: 40px;
+    padding: 12px 20px;
+    font: 400 16px var(--sans);
+    outline: none
+}
+
+.srch::placeholder {
+    color: var(--soft)
+}
+
+.chips {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 14px
+}
+
+.chip {
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    border-radius: 30px;
+    padding: 8px 16px;
+    font: 600 13px var(--sans);
+    cursor: pointer
+}
+
+.chip.on {
+    background: var(--btn);
+    color: var(--btntxt)
+}
+
+.card {
+    position: relative
+}
+
+.hrt {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 18px;
+    cursor: pointer
+}
+
+#favh {
+    padding: 14px 20px;
+    font-size: 18px
 }
