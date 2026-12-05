@@ -155,3 +155,5 @@ setTheme(LS('cd_theme')||'dark');
 upd();hist();
 addEventListener('hashchange',route);show(0);route();
 setTimeout(()=>{const l=$('#load');l.style.opacity=0;setTimeout(()=>l.remove(),500)},700);
+$('#menu').onclick=()=>$('header nav').classList.toggle('open');
+addEventListener('hashchange',()=>$('header nav').classList.remove('open'));
