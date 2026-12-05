@@ -101,7 +101,6 @@ Then open `index.html` in Chrome or Edge.
 - [ ] 🔐 User login and order history with a backend
 - [ ] 🥤 More drinks (Mirinda, Slice, Mazza)
 - [ ] ⚛️ Convert to React Three Fiber
-- [ ] ☁️ Deploy to Vercel or Netlify
 
 ## 👩‍💻 Author
 
