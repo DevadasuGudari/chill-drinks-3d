@@ -1,68 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Chill &amp; Co. – Ice Cold Drinks</title>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Oswald:wght@500;700&display=swap">
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chill &amp; Co. – Ice Cold Drinks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Oswald:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div id="load">
-        <div class="sp"></div>Chilling your drinks…
-    </div>
-    <div id="bgt"></div>
-    <canvas id="c"></canvas>
-    <header><a class="logo" href="#home">Chill &amp; Co.</a>
-        <nav><a href="#home">Home</a><a href="#products">Drinks</a><a href="#about">About</a><a href="#cart"
-                class="cart">Cart (<span id="cnt">0</span>)</a><button class="ic" id="thm"
-                aria-label="Change theme">🌙</button></nav>
-    </header>
+<div id="load"><div class="sp"></div>Chilling your drinks…</div>
+<div id="bgt"></div>
+<canvas id="c"></canvas>
+<header><a class="logo" href="#home">Chill &amp; Co.</a>
+<nav><a href="#home">Home</a><a href="#products">Drinks</a><a href="#about">About</a><a href="#cart" class="cart">Cart (<span id="cnt">0</span>)</a><button class="ic" id="thm" aria-label="Change theme">🌙</button></nav></header>
 
-    <section class="pg on" id="p-home">
-        <div class="in">
-            <p class="eye" id="cat"></p>
-            <h1 id="dn"></h1>
-            <p class="lead" id="tag"></p>
-            <div class="btns"><button class="b" id="addh">Add to cart</button><button class="b o" id="favh"
-                    aria-label="Favourite">♡</button><a class="b o" href="#products">View all drinks</a></div>
-        </div>
-    </section>
+<section class="pg on" id="p-home"><div class="in">
+<p class="eye" id="cat"></p><h1 id="dn"></h1><p class="lead" id="tag"></p>
+<div class="btns"><button class="b" id="addh">Add to cart</button><button class="b o" id="favh" aria-label="Favourite">♡</button><a class="b o" href="#products">View all drinks</a></div>
+</div></section>
 
-    <section class="pg" id="p-products">
-        <p class="eye">330 ml · Served cold</p>
-        <h2>Our drinks</h2><input id="q" class="srch" placeholder="Search drinks..." aria-label="Search drinks">
-        <div class="chips" id="chips"></div>
-        <div class="grid" id="grid"></div>
-    </section>
+<section class="pg" id="p-products"><p class="eye">330 ml · Served cold</p><h2>Our drinks</h2><input id="q" class="srch" placeholder="Search drinks..." aria-label="Search drinks"><div class="chips" id="chips"></div><div class="grid" id="grid"></div></section>
 
-    <section class="pg" id="p-about">
-        <p class="eye">About</p>
-        <h2>Cold drinks, simple site</h2>
-        <div class="txt">
-            <p>Chill &amp; Co. is a demo store that shows famous cool drinks in 3D. You can rotate every drink, browse
-                the range and add items to a cart.</p>
-            <p>This is a practice project built with HTML, CSS, JavaScript and Three.js. No real orders or payments
-                happen here.</p>
-            <p>Brand names belong to their owners. Prices are only demo prices.</p>
-        </div>
-    </section>
+<section class="pg" id="p-about"><p class="eye">About</p><h2>Cold drinks, simple site</h2>
+<div class="txt"><p>Chill &amp; Co. is a demo store that shows famous cool drinks in 3D. You can rotate every drink, browse the range and add items to a cart.</p>
+<p>This is a practice project built with HTML, CSS, JavaScript and Three.js. No real orders or payments happen here.</p>
+<p>Brand names belong to their owners. Prices are only demo prices.</p></div></section>
 
-    <section class="pg" id="p-cart">
-        <p class="eye">Checkout</p>
-        <h2>Your cart</h2>
-        <div class="cartbox" id="cart"></div>
-        <div class="cartbox" id="hist"></div>
-    </section>
+<section class="pg" id="p-cart"><p class="eye">Checkout</p><h2>Your cart</h2><div class="cartbox" id="cart"></div><div class="cartbox" id="hist"></div></section>
 
-    <footer>Demo website for learning. All brand names are trademarks of their owners.</footer>
-    <nav class="thumbs" id="thumbs" aria-label="Choose a drink"></nav>
+<footer>Demo website for learning. All brand names are trademarks of their owners.</footer>
+<nav class="thumbs" id="thumbs" aria-label="Choose a drink"></nav>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
 </body>
-
 </html>
