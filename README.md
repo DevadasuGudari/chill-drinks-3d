@@ -92,7 +92,6 @@ Then open `index.html` in Chrome or Edge.
 - [ ] Nutrition details page
 - [ ] Save cart using localStorage
 - [ ] Convert to React Three Fiber
-- [ ] Deploy to Vercel or Netlify
 
 ## 👩‍💻 Author
 
