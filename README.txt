@@ -1,56 +1,116 @@
-# Chill & Co. – 3D Cool Drinks
+# 🥤 Chill & Co.: 3D Cool Drinks Website
 
-A multi-page 3D cool drinks website made for practice. You can rotate real drink cans in 3D, browse the drinks and add them to a cart.
+<p align="center">
+  <img src="https://img.shields.io/badge/Three.js-r128-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-## Features
+<p align="center">
+  <strong>A multi-page cool drinks website with real 3D drink cans, built with Three.js.</strong>
+</p>
 
-- 3D drink cans: Coca-Cola, Pepsi, Sprite, Fanta and Thums Up (built with Three.js)
-- Shiny metal look, cold water drops and floating ice cubes
-- Drag to rotate the can, click a small can picture to switch drinks
-- Background color and big brand text change with each drink
-- 4 pages: Home, Drinks, About and Cart
-- Add to cart, change quantity and see the total price
+<p align="center">
+  🏠 Home &nbsp;•&nbsp; 🥤 Drinks &nbsp;•&nbsp; ℹ️ About &nbsp;•&nbsp; 🛒 Cart
+</p>
 
-## Pages
+---
 
-| Page | What it shows |
-|------|---------------|
-| Home | Big 3D drink with the drink switcher |
-| Drinks | Cards for all drinks with "View in 3D" and "Add" buttons |
-| About | Short info about the project |
-| Cart | Selected drinks, quantity buttons and total |
+## 🍹 About
 
-## Tech Used
+**Chill & Co.** is a front-end practice project. It shows famous cool drinks as 3D cans that you can rotate, browse and add to a cart.
 
-- HTML
-- CSS
-- JavaScript
-- Three.js (loaded from a CDN)
+## 🎯 Highlights
 
-## Project Structure
+| Feature | Description |
+|---|---|
+| 🥤 3D Drinks | Coca-Cola, Pepsi, Sprite, Fanta and Thums Up cans |
+| ✨ Realistic Look | Shiny metal, cold water drops and floating ice |
+| 🖱️ Drag to Rotate | Spin the can with your mouse or finger |
+| 🎨 Dynamic Theme | Background color changes with each drink |
+| 🛒 Cart | Add drinks, change quantity and see the total |
+| 📱 Responsive | Works on mobile, tablet and desktop |
 
-```
+## 🛠️ Technologies Used
+
+<p>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</p>
+
+## 📂 Project Structure
+
+```text
 chill-drinks-3d/
-├── index.html    # pages
+│
+├── index.html    # pages (Home, Drinks, About, Cart)
 ├── style.css     # design
 ├── script.js     # 3D drinks and page logic
 └── README.md
 ```
 
-## How to Run
+## 🚀 How to Run
 
-1. Download or clone this repo.
-2. Open `index.html` in Chrome or Edge.
-3. If the 3D does not show, open the folder in VS Code and use the **Live Server** extension.
+```bash
+git clone https://github.com/your-username/chill-drinks-3d.git
+cd chill-drinks-3d
+```
 
-An internet connection is needed for the Three.js library and the fonts.
+Then open `index.html` in Chrome or Edge.
 
-## What I Learned
+> If the 3D does not show, use the **Live Server** extension in VS Code. Internet is needed for the Three.js library and fonts.
 
-- Making 3D shapes with Three.js (cylinders, lights, reflections)
-- Making a multi-page site with one HTML file and JavaScript
-- Building a simple cart with JavaScript
+## 🎬 User Flow
 
-## Note
+```text
+🏠 Home (3D drink)
+      ↓
+🖱️ Drag to rotate / switch drinks
+      ↓
+🥤 Drinks page (all cards)
+      ↓
+🛒 Add to cart
+      ↓
+✅ Place demo order
+```
 
-Brand names belong to their owners. Only plain text names are used, with no real logos. This is a demo project for learning, and no real orders or payments happen here.
+## 📸 Screenshots
+
+| 🏠 Home | 🥤 Drinks |
+|---|---|
+| ![Home](screenshots/home.png) | ![Drinks](screenshots/drinks.png) |
+
+## 🔮 Future Enhancements
+
+- [ ] More drinks (Mountain Dew, 7UP, Limca)
+- [ ] Nutrition details page
+- [ ] Save cart using localStorage
+- [ ] Convert to React Three Fiber
+- [ ] Deploy to Vercel or Netlify
+
+## 👩‍💻 Author
+
+**Bhanusri Manukonda**
+
+B.Tech Computer Science & Engineering | Aspiring Full Stack Developer
+
+- GitHub: [@your-username](https://github.com/your-username)
+- LinkedIn: [your-name](https://www.linkedin.com/in/your-profile/)
+
+## 📄 License
+
+Made for **educational and portfolio purposes**. Brand names belong to their owners, and no real logos are used. No real orders or payments happen here.
+
+---
+
+<p align="center">
+
+### ⭐ If you like this project, please give the repository a star!
+
+</p>
