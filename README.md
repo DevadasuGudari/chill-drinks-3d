@@ -19,17 +19,23 @@
 
 ## 🍹 About
 
-**Chill & Co.** is a front-end practice project. It shows famous cool drinks as 3D cans that you can rotate, browse and add to a cart.
+**Chill & Co.** is a front-end practice project. It shows famous cool drinks as 3D cans that you can rotate, search, favourite and add to a cart.
 
 ## 🎯 Highlights
 
 | Feature | Description |
 |---|---|
-| 🥤 3D Drinks | Coca-Cola, Pepsi, Sprite, Fanta and Thums Up cans |
+| 🥤 3D Drinks | 9 cans: Coca-Cola, Pepsi, Sprite, Fanta, Thums Up, Mountain Dew, 7UP, Limca and Maaza |
 | ✨ Realistic Look | Shiny metal, cold water drops and floating ice |
 | 🖱️ Drag to Rotate | Spin the can with your mouse or finger |
+| 🧊 Ice Burst | Ice cubes burst out when you add or change a drink |
 | 🎨 Dynamic Theme | Background color changes with each drink |
+| 🌗 Dark / Light Mode | Theme toggle, saved in the browser |
+| 🔍 Search & Filter | Find drinks by name or type (Cola, Lemon-lime, Orange...) |
+| ❤️ Favourites | Heart your drinks and filter by favourites |
 | 🛒 Cart | Add drinks, change quantity and see the total |
+| 💾 Saved Data | Cart, favourites and past orders saved with localStorage |
+| ⏳ Loading Screen | Shows while the 3D drinks are getting ready |
 | 📱 Responsive | Works on mobile, tablet and desktop |
 
 ## 🛠️ Technologies Used
@@ -49,8 +55,9 @@
 ```text
 chill-drinks-3d/
 │
+├── images/       # screenshots
 ├── index.html    # pages (Home, Drinks, About, Cart)
-├── style.css     # design
+├── style.css     # design and themes
 ├── script.js     # 3D drinks and page logic
 └── README.md
 ```
@@ -58,7 +65,7 @@ chill-drinks-3d/
 ## 🚀 How to Run
 
 ```bash
-git clone https://github.com/your-username/chill-drinks-3d.git
+git clone https://github.com/DevadasuGudari/chill-drinks-3d.git
 cd chill-drinks-3d
 ```
 
@@ -69,15 +76,17 @@ Then open `index.html` in Chrome or Edge.
 ## 🎬 User Flow
 
 ```text
+⏳ Loading Screen
+      ↓
 🏠 Home (3D drink)
       ↓
 🖱️ Drag to rotate / switch drinks
       ↓
-🥤 Drinks page (all cards)
+🥤 Drinks page (search, filter, favourites)
       ↓
 🛒 Add to cart
       ↓
-✅ Place demo order
+✅ Place demo order → 🧾 Past orders
 ```
 
 ## 📸 Screenshots
@@ -88,10 +97,11 @@ Then open `index.html` in Chrome or Edge.
 
 ## 🔮 Future Enhancements
 
-- [ ] More drinks (Mountain Dew, 7UP, Limca)
-- [ ] Nutrition details page
-- [ ] Save cart using localStorage
-- [ ] Convert to React Three Fiber
+- [ ] 📋 Nutrition details page for each drink
+- [ ] 🔐 User login and order history with a backend
+- [ ] 🥤 More drinks (Mirinda, Slice, Mazza)
+- [ ] ⚛️ Convert to React Three Fiber
+- [ ] ☁️ Deploy to Vercel or Netlify
 
 ## 👩‍💻 Author
 
