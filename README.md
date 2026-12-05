@@ -84,7 +84,7 @@ Then open `index.html` in Chrome or Edge.
 
 | 🏠 Home | 🥤 Drinks |
 |---|---|
-| ![Home](screenshots/home.png) | ![Drinks](screenshots/drinks.png) |
+| ![Home](images/Home.png) | ![Drinks](images/Drinks.png) |
 
 ## 🔮 Future Enhancements
 
@@ -92,7 +92,6 @@ Then open `index.html` in Chrome or Edge.
 - [ ] Nutrition details page
 - [ ] Save cart using localStorage
 - [ ] Convert to React Three Fiber
-- [ ] Deploy to Vercel or Netlify
 
 ## 👩‍💻 Author
 
